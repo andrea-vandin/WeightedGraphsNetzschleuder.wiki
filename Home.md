@@ -12,9 +12,10 @@ After following the link:
   - `model_names=["blumenau_drug"]`
   - In most of the cases, you shall use the identifiers in the first column [here](https://networks.skewed.de/?tags=Weighted)
     - For some models you might need to use a different ID, as specified in the repository page
+  - In the notebook you find a list of all weighted graphs found on 21/07/22 sorted from smallest number of nodes to largest
   - E.g.: 
     - `model_names=["blumenau_drug","cattle"]`
-    - In the notebook you find a list of all weighted graphs found on 21/07/22 sorted from smallest number of nodes to largest
+    
 - Set flags `download_file` and `store_on_gdrive` to `True` or `False`
   - `store_on_gdrive=True` implies that exported CSV files will be stored in your google drive
   - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported CSV files will be downloaded
