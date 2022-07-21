@@ -23,3 +23,6 @@ After following the link:
 
 > Beware: not all graphs classified as weighted actually come with weights.
 > - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.
+> In these cases, we
+> - set al weights to 1
+> - add 'defaultWeights' to the name of every created file
