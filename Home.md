@@ -21,6 +21,14 @@ After following the link:
   - All installation steps will be performed
   - The weighted graph `blumenau_drug` will be processed
 
+
+__Output__
+- You will get in output:
+  - model_nameA.csv: a compact representation of the edges: source,target,weight
+  - model_nameB.csv: a file necessary to ERODE. It contains value 0 for each node
+  - import_model_name.ode: an ERODE file able to process the CSV files. It will create a file containing the ODEs corresponding to the system of equations Ax=B.
+
+
 > __Beware__: __not all graphs classified as weighted actually come with weights.__
 > - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.
 > - In these cases, we
