@@ -1,11 +1,11 @@
 This repository contains code to process weighted graphs from [https://networks.skewed.de/?tags=Weighted](https://networks.skewed.de/?tags=Weighted) to export them in a CSV format supported by the [https://www.erode.eu/](ERODE) tool
 
 Please open the following jupyter lab notebook on Google colab and run it.
-- Just click on 'Copy to Drive' to create your own copy of this file on your Google drive
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrea-vandin/WeightedGraphsNetzschleuder/blob/main/Graph_tool_to_ERODE.ipynb)
+
+After following the link:
+- Click on 'Copy to Drive' to create your own copy of this file on your Google drive
   - __highly suggested__, otherwise you will loose any change applied and file created
-- Then just run all cells. 
-  - All installation steps will be performed
-  - The weighted graph `blumenau_drug` will be processed
 - Add all graphs of interest in the list `model_names`
   - `model_names=["blumenau_drug"]`
   - You shall use the identifier in the first column [here](https://networks.skewed.de/?tags=Weighted)
@@ -13,4 +13,6 @@ Please open the following jupyter lab notebook on Google colab and run it.
 - Set flags `download_file` and `store_on_gdrive` to `True` or `False`
   - `store_on_gdrive=True` implies that exported CSV files will be stored in your google drive
   - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported CSV files will be downloaded
-
+- Run all cells. 
+  - All installation steps will be performed
+  - The weighted graph `blumenau_drug` will be processed
