@@ -22,7 +22,7 @@ After following the link:
   - The weighted graph `blumenau_drug` will be processed
 
 > __Beware__: __not all graphs classified as weighted actually come with weights.__
-> - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.
+> - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.<br/>
 > In these cases, we
 > - set all weights to 1
 > - add 'defaultWeights' to the name of every created file
