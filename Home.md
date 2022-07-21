@@ -20,3 +20,6 @@ After following the link:
 - Run all cells. 
   - All installation steps will be performed
   - The weighted graph `blumenau_drug` will be processed
+
+> Beware: not all graphs classified as weighted actually come with weights.
+> - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.
