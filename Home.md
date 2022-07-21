@@ -7,6 +7,7 @@ Please open the following jupyter lab notebook on Google colab and run it.
 After following the link:
 - Click on 'Copy to Drive' to create your own copy of this file on your Google drive
   - __highly suggested__, otherwise you will loose any change applied and file created
+  - If you decide to copy the notebook, the next time open your local copy by accessing it from [here](https://drive.google.com/drive/u/0/my-drive), navigating to __Colab Notebooks__
 - Add all graphs of interest in the list `model_names`
   - `model_names=["blumenau_drug"]`
   - You shall use the identifier in the first column [here](https://networks.skewed.de/?tags=Weighted)
