@@ -10,8 +10,10 @@ After following the link:
   - If you decide to copy the notebook, the next time open your local copy by accessing it from [here](https://drive.google.com/drive/u/0/my-drive), navigating to __Colab Notebooks__
 - Add all graphs of interest in the list `model_names`
   - `model_names=["blumenau_drug"]`
-  - You shall use the identifier in the first column [here](https://networks.skewed.de/?tags=Weighted)
-  - E.g.: `model_names=["blumenau_drug","kangaoo"]`
+  - You shall use the identifiers in the first column [here](https://networks.skewed.de/?tags=Weighted)
+  - E.g.: 
+    - `model_names=["blumenau_drug","kangaoo"]`
+    - In the notebook you find a list of all weighted graphs found on 21/07/22 sorted from smallest number of nodes to largest
 - Set flags `download_file` and `store_on_gdrive` to `True` or `False`
   - `store_on_gdrive=True` implies that exported CSV files will be stored in your google drive
   - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported CSV files will be downloaded
