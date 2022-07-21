@@ -21,7 +21,7 @@ After following the link:
   - All installation steps will be performed
   - The weighted graph `blumenau_drug` will be processed
 
-> Beware: not all graphs classified as weighted actually come with weights.
+> __Beware__: not all graphs classified as weighted actually come with weights.
 > - E.g., [__hens__](https://networks.skewed.de/net/hens) does not actually come with weights.
 > In these cases, we
 > - set al weights to 1
