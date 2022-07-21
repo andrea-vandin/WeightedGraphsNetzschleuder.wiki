@@ -27,6 +27,11 @@ __Output__
   - model_nameA.csv: a compact representation of the edges: source,target,weight
   - model_nameB.csv: a file necessary to ERODE. It contains value 0 for each node
   - import_model_name.ode: an ERODE file able to process the CSV files. It will create a file containing the ODEs corresponding to the system of equations Ax=B.
+- You shall:
+  - Download and run ERODE
+  - Create a new project
+  - Drag&drop the three files there. Open import_model_name.ode, and click on the button with the ERODE logo to run the ERODE file
+  - Please find manual and installation instructions [here](www.erode.eu)
 
 
 > __Beware__: __not all graphs classified as weighted actually come with weights.__
