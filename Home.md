@@ -11,7 +11,8 @@ After following the link:
 - Add all graphs of interest in the list `model_names`
   - `model_names=["blumenau_drug"]`
   - In most of the cases, you shall use the identifiers in the first column [here](https://networks.skewed.de/?tags=Weighted)
-    - For some models you might need to use a different ID, as specified in the repository page
+    - For some models you might need to use a different ID, as specified in the repository page 
+    - E.g., `ambassador` actually consist of 15 graphs, each of which shall be named as `ambassador/model_name1`, `ambassador/model_name2` ...
   - In the notebook you find a list of all weighted graphs found on 21/07/22 sorted from smallest number of nodes to largest
   - E.g.: 
     - `model_names=["blumenau_drug","cattle"]`
@@ -41,3 +42,5 @@ __Output__
 > - In these cases, we
 >   - set all weights to 1
 >   - add 'defaultWeights' to the name of every created file
+> - Other models have custom names for the 'weights' column in the source files
+>   - In the jupyter file you will find this handled for some classes of models (dictionary `prefix_to_weight`)
