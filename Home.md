@@ -22,7 +22,9 @@ After following the link:
   - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported CSV files will be downloaded
 - Run all cells. 
   - All installation steps will be performed
-  - The weighted graph `blumenau_drug` will be processed
+  - The weighted graphs specified in list `model_names` will be processed
+    - Colab might fail if you try to process all weighted graphs due to excessive usage of RAM (just split the list in two or more, and run again)
+       - Certain models are just too big for colab (e.g. `bag_of_words/pubmed`)
 
 
 __Output__
