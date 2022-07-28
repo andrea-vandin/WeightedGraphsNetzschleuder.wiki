@@ -18,8 +18,8 @@ After following the link:
     - `model_names=["blumenau_drug","cattle"]`
     
 - Set flags `download_file` and `store_on_gdrive` to `True` or `False`
-  - `store_on_gdrive=True` implies that exported CSV files will be stored in your google drive
-  - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported CSV files will be downloaded
+  - `store_on_gdrive=True` implies that exported files will be stored in your google drive
+  - `store_on_gdrive=True` (and at the same time `store_on_gdrive=False`) implies that exported files will be downloaded
 - Run all cells. 
   - All installation steps will be performed
   - The weighted graphs specified in list `model_names` will be processed
