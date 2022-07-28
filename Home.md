@@ -26,9 +26,7 @@ After following the link:
     - Colab might fail if you try to process all weighted graphs due to excessive usage of RAM (just split the list in two or more, and run again)
        - Certain models are just too big for colab (e.g. `bag_of_words/pubmed`)
 
----
-
-__TODO Output__
+__Output__
 - You will get in output:
   - model_nameA.csv: a compact representation of the edges: source,target,weight
   - model_nameB.csv: a file necessary to ERODE. It contains value 0 for each node
