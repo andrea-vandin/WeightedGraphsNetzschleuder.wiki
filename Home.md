@@ -27,7 +27,7 @@ After following the link:
        - Certain models are just too big for colab (e.g. `bag_of_words/pubmed`)
 
 
-__Output__
+__TODO Output__
 - You will get in output:
   - model_nameA.csv: a compact representation of the edges: source,target,weight
   - model_nameB.csv: a file necessary to ERODE. It contains value 0 for each node
